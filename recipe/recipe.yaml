@@ -1,5 +1,5 @@
 context:
-  version: "1.1.3"
+  version: "1.1.4"
 
 package:
   name: rslib
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://registry.npmjs.org/@rslib/core/-/core-${{ version }}.tgz
-  sha256: c7fe297b369c4416c57c4b8abab5b46197805d5fabdf9ffd267c11f5c501c945
+  sha256: 03232b797c1b10f1f6460902217c2f9ba8517d8d8a9ddcd4fe6e0d70a0904136
 
 build:
   number: 0
